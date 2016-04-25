@@ -18,4 +18,6 @@ You'll notice that main is quite empty and that's exactly how we'd like it to be
 
     #include <iostream> 
 
-isn't necessary right now, and may be removed without penalty. 
+isn't necessary right now, and may be removed without penalty.  
+
+__Next__ [Gameconfig Namespace](https://github.com/ncgreco1440/OpenGL/wiki/Gameconfig)
