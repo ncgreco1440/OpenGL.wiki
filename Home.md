@@ -8,10 +8,10 @@ _**NOTE**_: This project is still a work in progress!
 Perhaps the worst thing about OpenGL tutorials is that they tend to bloat up your main() with all of it's startup code, which is painstakingly hard to comprehend and insulting to the learner as you MUST have a solid foundation in C/C++ before even embarking on your OpenGL journey. So why put all hard work to waste by not teaching the learner how to actually write OpenGL applications like the way they've been taught to write good console applications?  
 
 ###Table of Contents
-- Main
-- Gameconfig
-- MainGame
-- GLSLProgram
+- [Main()](https://github.com/ncgreco1440/OpenGL/wiki/Main)
+- [Gameconfig Namespace](https://github.com/ncgreco1440/OpenGL/wiki/Gameconfig)
+- [MainGame Class](https://github.com/ncgreco1440/OpenGL/wiki/Maingame)
+- [GLSLProgram Class](https://github.com/ncgreco1440/OpenGL/wiki/GLSLProgram)
  
 
 
