@@ -1,5 +1,7 @@
 #GLSLProgram Class
 
+The GLSLProgram Class is a bit heavier than the previous files so lets go through it step by step. It is worth mentioning now that I will not provide the implementation source code here as it won't contribute much to my actual explanation here, but rather just make this page much longer than it needs to be. However, you can always pull it up in your project. 
+
     #ifndef glslprogram_h
     #define glslprogram_h
 
@@ -39,3 +41,18 @@
     };
 
     #endif
+
+The first thing to take note of is the class scoped enum **ShaderType**. This enum makes things a bit nicer, and comprehensible to look at later on when we need to specify what shader types we wish to make. PROGRAM is an enum for an actual shader program which is subject to all the error checking that regular shaders go through. 
+ 
+    enum ShaderType
+    {
+        VERTEX,
+        FRAGMENT,
+        TESSILATION,
+        GEOMETRY,
+        PROGRAM
+    };
+
+Our constructor will use member initialization to set out GLuint (pointers) to 0. For simplicity I only include a single vertex and a single fragment shader, but you can most certainly expand this to include a tessilation, geometry, and multiples of vertex/fragment shaders. 
+
+    GLSLProgram():_programID(0), _vertexID(0), _fragmentID(0){};
