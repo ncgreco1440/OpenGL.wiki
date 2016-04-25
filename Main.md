@@ -15,4 +15,7 @@ Like all C++ applications, we begin with a main function. The main function in t
 You'll notice that main is quite empty and that's exactly how we'd like it to be. The usefulness of this application is that you'll be up and running with OpenGL in no time, and when you want to make edits you simply adjust several lines of code most likely within MainGame and not in main() like so many abysmal tutorials do.  
 
 **NOTES**
-#include <iostream> isn't necessary right now, and may be removed without penalty. 
+
+    #include <iostream> 
+
+isn't necessary right now, and may be removed without penalty. 
