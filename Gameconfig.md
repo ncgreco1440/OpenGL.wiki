@@ -61,3 +61,5 @@ This file is implemented with **Gameconfig.src** located in **/src**.
 
 Note that some rudimentary input has already been implemented for you. Such as pressing the **ESC** key will invoke glSetWindowShouldClose() resulting in the application being terminated by the user.  
 The application also couts the position of your mouse upon left clicking. The beginnings of button functionality...
+
+_NEXT_ [GLSLProgram Class](https://github.com/ncgreco1440/OpenGL/wiki/GLSLProgram)
