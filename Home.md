@@ -2,6 +2,7 @@
 ## Start Up App Wiki
 
 _**NOTE**_: This project is still a work in progress!  
+**Last Updated: 04/25/16**
 
 **_From the Author_**: This project is meant to serve as a foundation for those learning OpenGL and need to get applications up and running quickly. The one thing about OpenGL is that you need a good amount of startup code in order to just get your first "Hello Triangle" up and running especially with Modern OpenGL's Core Profile which _requires_ you to write your own vertex and fragment shaders. 
 
