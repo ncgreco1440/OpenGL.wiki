@@ -29,7 +29,7 @@ You'll also notice that globalized functions also appear here. Right now you'll 
 
     #endif
 
-This file is implemented with **Gameconfig.src** located in **/src**.
+This file is implemented with **Gameconfig.cpp** located in **/src**.
 
     #include <Gameconfig.h>
 
