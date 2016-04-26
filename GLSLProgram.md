@@ -66,4 +66,14 @@ Our constructor will use member initialization to set the GLuint (pointers) priv
 
 The next method in the public interface is compileShaders. This method will accept two const std::string & arguments which correspond to the vertex and fragment shader file paths. This function will internally invoke the class private methods to compile and attach the shaders to a new shader program. 
 
-     void compileShaders(const std::string& vertex, const std::string& fragment);
+    void compileShaders(const std::string& vertex, const std::string& fragment);
+
+linkShaders is the final initializing method you must invoke to actually complete the linking and compiling of the final shader program. This may be going away in a future build and will be baked into the compileShaders method. After linkShaders has been invoked successfully, we are ready to use and unuse our shader program.  
+
+    void linkShaders();
+
+In order for the shader to actually be of _use_ it needs to be _used_ before drawing takes place. However, we may not always want x shader to be in use when drawing all of our objects, sometimes we want shader x for sprite a and then we want to use shader w for sprite h...etc...So we need both a use and unuse method that will set our shader program be used by our GPU and then not be used by our GPU.  
+ 
+    void use();         // invoked before drawing takes place
+    // Draw stuff...
+    void unuse();       // invoked after drawing takes place
