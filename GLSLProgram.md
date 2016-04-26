@@ -2,7 +2,10 @@
 
 The GLSLProgram Class is a bit heavier than the previous files so lets go through it step by step. It is worth mentioning now that I will not provide the implementation source code here as it won't contribute much to my actual explanation here, but rather just make this page much longer than it needs to be. However, you can always pull it up in your project.  
 
+**Overview**  
 The idea behind this class is to create shader program objects that can be switched in and out of our application as they need to be throughout the duration of our application. Shaders are essentially the blood of your graphical program. Without them, you don't have much room for design nor to flex your mathematical muscles. So with that, it would be very nice to simply invoked 1 or 2 functions to get our newest shaders up and running with this class taking care of all the compiling, linking, and error checking for us no?  
+
+**The Code**
 
     #ifndef glslprogram_h
     #define glslprogram_h
