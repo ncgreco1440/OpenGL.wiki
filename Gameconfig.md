@@ -2,7 +2,7 @@
 
 The Gameconfig Namespace is your globalized control panel for all variables you want to make global throughout the duration of your OpenGL Application. I've placed extern variables here for the application window's _TITLE_, _HEIGHT_, and _WIDTH_. You may add more extern variables here if you wish remember that to use them, you must prefix them with **gconf::**  
 
-You'll also notice that globalized functions also appear here. Right now you'll find two callback function prototypes that correspond to key and mouse input. As of 04/25/16 only direct key and mouse button presses/releases will trigger a callback, if you wish to utilize mouse movement (for camera rotations, etc...) then a quick trip to GLFW's documentation will set you on the right path. 
+You'll also notice that globalized functions also appear here. Right now you'll find two callback function prototypes that correspond to key and mouse input. As of 04/25/16 only direct key and mouse button presses/releases will trigger a callback, if you wish to utilize mouse movement (for camera rotations, etc...) then a quick trip to [GLFW's documentation](http://www.glfw.org/docs/latest/group__input.html#ga7dad39486f2c7591af7fb25134a2501d) will set you on the right path. 
 
     #ifndef Gameconfig_h
     #define Gameconfig_h
