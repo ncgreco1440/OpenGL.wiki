@@ -75,5 +75,4 @@ linkShaders is the final initializing method you must invoke to actually complet
 In order for the shader to actually be of _use_ it needs to be _used_ before drawing takes place. However, we may not always want x shader to be in use when drawing all of our objects, sometimes we want shader x for sprite a and then we want to use shader w for sprite h...etc...So we need both a use and unuse method that will set our shader program be used by our GPU and then not be used by our GPU.  
  
     void use();         // invoked before drawing takes place
-    // Draw stuff...
     void unuse();       // invoked after drawing takes place
