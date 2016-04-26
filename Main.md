@@ -1,5 +1,10 @@
 #Main()
+
+**Overview**
+
 Like all C++ applications, we begin with a main function. The main function in this particular OpenGL  application does not have command line arguments as you aren't exactly meant to ever pass in arguments to begin  with, but who knows maybe a neat Easter Egg you'll want to add in command line arguments for those that are tech savvy. I have purposefully omitted them as they aren't necessary for what we are trying to do.  
+
+---
 
 **The Code**  
 
