@@ -76,3 +76,7 @@ In order for the shader to actually be of _use_ it needs to be _used_ before dra
  
     void use();         // invoked before drawing takes place
     void unuse();       // invoked after drawing takes place
+
+Diving into one of the final beginner topics of shaders, we have a getUniformLocation method. This method will return a GLuint (pointer) to a uniform variable we set within our shader program. Getting access to this uniform variable allows us to assign it different values per draw call, which allows animation to happen. 
+
+    GLuint getUniformLocation(const std::string& uniformName);
