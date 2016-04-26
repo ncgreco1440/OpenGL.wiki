@@ -5,6 +5,8 @@ The GLSLProgram Class is a bit heavier than the previous files so lets go throug
 **Overview**  
 The idea behind this class is to create shader program objects that can be switched in and out of our application as they need to be throughout the duration of our application. Shaders are essentially the blood of your graphical program. Without them, you don't have much room for design nor to flex your mathematical muscles. So with that, it would be very nice to simply invoked 1 or 2 functions to get our newest shaders up and running with this class taking care of all the compiling, linking, and error checking for us no?  
 
+---  
+
 **The Code**
 
     #ifndef glslprogram_h
@@ -58,6 +60,10 @@ The first thing to take note of is the class scoped enum **ShaderType**. This en
         PROGRAM
     };
 
-Our constructor will use member initialization to set out GLuint (pointers) to 0. For simplicity I only include a single vertex and a single fragment shader, but you can most certainly expand this to include a tessilation, geometry, and multiples of vertex/fragment shaders. 
+Our constructor will use member initialization to set the GLuint (pointers) private data members to 0. For simplicity I only include a single vertex and a single fragment shader, but you can most certainly expand this to include a tessilation, geometry, and multiples of vertex/fragment shaders. 
 
-    GLSLProgram():_programID(0), _vertexID(0), _fragmentID(0){};
+    GLSLProgram():_programID(0), _vertexID(0), _fragmentID(0){};  
+
+The next method in the public interface is compileShaders. This method will accept two const std::string & arguments which correspond to the vertex and fragment shader file paths. This function will internally invoke the class private methods to compile and attach the shaders to a new shader program. 
+
+     void compileShaders(const std::string& vertex, const std::string& fragment);
